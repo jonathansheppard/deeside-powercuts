@@ -1,6 +1,8 @@
 {
- "checked_at": "2026-11-28T20:00:02.861161+00:00",
- "live": [
+ "checked_at": "2026-11-28T20:05:01.106737+00:00",
+ "live": [],
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-2516840-i",
    "outcodes": "CH8",
@@ -12,12 +14,9 @@
    "message": "We turned the power off in the CH8 postcode area of Llanasa due to reports of a fault on the overhead line network. At this stage, we aim to have your supply restored by 28/11/2026, 20:45. We will update this message as we progress with the investigation and repair. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We are working as quickly and safely as possible to restore your supply. We apologise for the inconvenience and thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2516840-i&postcode=",
-   "restored_at": "",
+   "restored_at": "Sat 28 Nov, 20:05",
    "area": "Holywell and the coast"
-  }
- ],
- "planned": [],
- "restored": [
+  },
   {
    "ref": "INCD-2516714-i",
    "outcodes": "CH6",
@@ -81,7 +80,7 @@
   "year_label": "2026",
   "this_month": 29,
   "this_year": 40,
-  "average_minutes": 228,
+  "average_minutes": 229,
   "longest": {
    "minutes": 612,
    "town": "DEESIDE",
@@ -126,7 +125,7 @@
     "area": "Holywell and the coast",
     "this_year": 9,
     "this_month": 8,
-    "average_minutes": 234,
+    "average_minutes": 236,
     "longest_minutes": 611
    }
   ],
@@ -141,7 +140,7 @@
    },
    {
     "label": "3 to 6 hours",
-    "count": 10
+    "count": 11
    },
    {
     "label": "6 to 12 hours",
@@ -296,8 +295,8 @@
   "recent": [
    {
     "start": "Sat 28 Nov, 15:54",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Sat 28 Nov, 20:05",
+    "duration_minutes": 250,
     "outcodes": "CH8",
     "town": ""
    },
