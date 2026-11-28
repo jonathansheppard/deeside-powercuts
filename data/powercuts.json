@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-11-28T19:55:02.037138+00:00",
- "live": [],
+ "checked_at": "2026-11-28T20:00:02.861161+00:00",
+ "live": [
+  {
+   "ref": "INCD-2516840-i",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 2,
+   "postcode_list": "CH8 9NF, CH8 9NJ",
+   "started": "Sat 28 Nov, 15:54",
+   "eta": "Sat 28 Nov, 20:45",
+   "message": "We turned the power off in the CH8 postcode area of Llanasa due to reports of a fault on the overhead line network. At this stage, we aim to have your supply restored by 28/11/2026, 20:45. We will update this message as we progress with the investigation and repair. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We are working as quickly and safely as possible to restore your supply. We apologise for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2516840-i&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -64,8 +79,8 @@
   "since": "26 October 2026",
   "month_label": "November",
   "year_label": "2026",
-  "this_month": 28,
-  "this_year": 39,
+  "this_month": 29,
+  "this_year": 40,
   "average_minutes": 228,
   "longest": {
    "minutes": 612,
@@ -109,8 +124,8 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 8,
-    "this_month": 7,
+    "this_year": 9,
+    "this_month": 8,
     "average_minutes": 234,
     "longest_minutes": 611
    }
@@ -274,11 +289,18 @@
     },
     {
      "label": "28 Nov",
-     "count": 1
+     "count": 2
     }
    ]
   },
   "recent": [
+   {
+    "start": "Sat 28 Nov, 15:54",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": ""
+   },
    {
     "start": "Sat 28 Nov, 10:48",
     "end": "Sat 28 Nov, 11:58",
@@ -411,13 +433,6 @@
     "duration_minutes": 311,
     "outcodes": "CH7",
     "town": "MOLD"
-   },
-   {
-    "start": "Tue 3 Nov, 20:53",
-    "end": "Wed 4 Nov, 04:58",
-    "duration_minutes": 485,
-    "outcodes": "CH5",
-    "town": "DEESIDE"
    }
   ]
  }
