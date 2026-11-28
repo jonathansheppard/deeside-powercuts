@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T20:10:01.803672+00:00",
+ "checked_at": "2026-11-28T20:15:01.770738+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -58,20 +58,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-716945-k&postcode=",
    "restored_at": "Fri 27 Nov, 15:28",
    "area": "Queensferry, Connah's Quay, Shotton and Hawarden; Saltney, Broughton and Penyffordd"
-  },
-  {
-   "ref": "INCD-2516156-i",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 9,
-   "postcode_list": "CH8 9LH, CH8 9LS, CH8 9LW, CH8 9LT, CH8 9JS, CH8 9LN, CH8 9LL, CH8 9LJ, CH8 9NE",
-   "started": "Thu 26 Nov, 19:05",
-   "eta": "Thu 26 Nov, 23:20",
-   "message": "There is an unexpected power cut affecting the CH8 postcode area of Gwespyr. Our emergency response team has been alerted to investigate the fault. We aim to restore power by 23:20. We apologise for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2516156-i&postcode=",
-   "restored_at": "Thu 26 Nov, 20:13",
-   "area": "Holywell and the coast"
   }
  ],
  "stats": {
