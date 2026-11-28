@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T20:15:01.770738+00:00",
+ "checked_at": "2026-11-28T20:25:01.094196+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -11,7 +11,7 @@
    "postcode_list": "CH8 9NF, CH8 9NJ",
    "started": "Sat 28 Nov, 15:54",
    "eta": "Sat 28 Nov, 20:45",
-   "message": "We turned the power off in the CH8 postcode area of Llanasa due to reports of a fault on the overhead line network. At this stage, we aim to have your supply restored by 28/11/2026, 20:45. We will update this message as we progress with the investigation and repair. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We are working as quickly and safely as possible to restore your supply. We apologise for the inconvenience and thank you for your patience.",
+   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2516840-i&postcode=",
    "restored_at": "Sat 28 Nov, 20:08",
