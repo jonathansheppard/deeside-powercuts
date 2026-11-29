@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-11-29T23:15:01.925150+00:00",
- "live": [],
+ "checked_at": "2026-11-29T23:40:07.059558+00:00",
+ "live": [
+  {
+   "ref": "INCD-717095-k",
+   "outcodes": "CH7, CH4",
+   "town": "",
+   "postcodes": 70,
+   "postcode_list": "CH7 4RF, CH7 4LB, CH7 4RG, CH7 4RE, CH7 4HR, CH7 4HW, CH7 4HT, CH7 4HS, CH7 4HX, CH7 4HU, CH7 4HP, CH7 4HN, CH7 4HL, CH7 4HG, CH7 4JJ, CH7 4JB, CH7 4JA, CH7 4HY, CH4 0JR, CH7 4RR, CH7 4RP, CH7 4RT, CH7 4RN, CH7 4RW, CH7 4BH, CH7 4BN, CH7 4SQ, CH7 4UL, CH7 4SG, CH7 4SF, CH7 4SN, CH7 4SJ, CH7 4UD, CH7 4UE, CH7 4SY, CH7 4SX, CH7 4UG, CH7 4UF, CH7 4UQ, CH7 4SR, CH7 4UH, CH7 4SB, CH7 4UJ, CH7 4AG, CH7 4SL, CH7 4SP, CH7 4SW, CH7 4SS, CH7 4RQ, CH7 4SD, CH7 4RU, CH7 4RJ, CH7 4SE, CH7 4RL, CH7 4RS, CH7 4RH, CH7 4LU, CH7 4SZ, CH7 4AJ, CH47 4SB, CH7 4AQ, CH7 4DP, CH7 4HZ, CH7 4HQ, CH7 4HH, CH7 4HJ, CH7 4GA, CH7 4HA, CH7 4RZ, CH7 4SU",
+   "started": "Sun 29 Nov, 23:27",
+   "eta": "Mon 30 Nov, 01:27",
+   "message": "There is a power cut in the CH7 postcode area of MOLD. We will attempt to reset the network remotely to restore power in stages, and our emergency response team are on their way to the area to investigate the cause of the fault. We are aiming to have your power restored by 30/11/2026, 01:27. We are sorry for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717095-k&postcode=",
+   "restored_at": "",
+   "area": "Mold, Buckley and nearby villages; Saltney, Broughton and Penyffordd"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -36,8 +51,8 @@
   "since": "26 October 2026",
   "month_label": "November",
   "year_label": "2026",
-  "this_month": 29,
-  "this_year": 40,
+  "this_month": 30,
+  "this_year": 41,
   "average_minutes": 229,
   "longest": {
    "minutes": 612,
@@ -49,8 +64,8 @@
    {
     "outcode": "CH4",
     "area": "Saltney, Broughton and Penyffordd",
-    "this_year": 4,
-    "this_month": 4,
+    "this_year": 5,
+    "this_month": 5,
     "average_minutes": 246,
     "longest_minutes": 448
    },
@@ -73,8 +88,8 @@
    {
     "outcode": "CH7",
     "area": "Mold, Buckley and nearby villages",
-    "this_year": 13,
-    "this_month": 8,
+    "this_year": 14,
+    "this_month": 9,
     "average_minutes": 230,
     "longest_minutes": 593
    },
@@ -250,11 +265,18 @@
     },
     {
      "label": "29 Nov",
-     "count": 0
+     "count": 1
     }
    ]
   },
   "recent": [
+   {
+    "start": "Sun 29 Nov, 23:27",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH7, CH4",
+    "town": ""
+   },
    {
     "start": "Sat 28 Nov, 15:54",
     "end": "Sat 28 Nov, 20:08",
@@ -387,13 +409,6 @@
     "duration_minutes": 448,
     "outcodes": "CH4",
     "town": ""
-   },
-   {
-    "start": "Wed 4 Nov, 10:07",
-    "end": "Wed 4 Nov, 15:18",
-    "duration_minutes": 311,
-    "outcodes": "CH7",
-    "town": "MOLD"
    }
   ]
  }
