@@ -1,7 +1,8 @@
 {
- "checked_at": "2026-11-30T16:05:02.872085+00:00",
+ "checked_at": "2026-11-30T16:20:03.482696+00:00",
  "live": [],
- "planned": [
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-699274-r",
    "outcodes": "CH7",
@@ -10,14 +11,12 @@
    "postcode_list": "CH7 6LG, CH7 6NZ",
    "started": "Mon 16 Nov, 14:55",
    "eta": "Mon 30 Nov, 16:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 30-NOV-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699274-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Mon 30 Nov, 16:00",
    "area": "Mold, Buckley and nearby villages"
-  }
- ],
- "restored": [
+  },
   {
    "ref": "INCD-717095-k",
    "outcodes": "CH7, CH4",
