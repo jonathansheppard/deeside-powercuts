@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T10:50:02.416308+00:00",
+ "checked_at": "2026-12-01T10:55:01.884361+00:00",
  "live": [],
  "planned": [
   {
@@ -29,7 +29,7 @@
    "message": "There is a power cut affecting the CH7 postcode area of BUCKLEY. We aim to restore power by 01/12/2026, 12:28 but may be able to get some customers on sooner. The timeframe may change based on our investigations and the work required to fix the issue. We will keep you updated with any changes. We are sorry for the inconvenience and thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2518034-i&postcode=",
-   "restored_at": "Tue 1 Dec, 10:50",
+   "restored_at": "Tue 1 Dec, 10:53",
    "area": "Mold, Buckley and nearby villages"
   },
   {
@@ -294,8 +294,8 @@
   "recent": [
    {
     "start": "Tue 1 Dec, 10:28",
-    "end": "Tue 1 Dec, 10:50",
-    "duration_minutes": 21,
+    "end": "Tue 1 Dec, 10:53",
+    "duration_minutes": 24,
     "outcodes": "CH7",
     "town": "BUCKLEY"
    },
