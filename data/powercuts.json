@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-12-01T10:35:01.765668+00:00",
- "live": [],
+ "checked_at": "2026-12-01T10:40:02.617998+00:00",
+ "live": [
+  {
+   "ref": "INCD-2518034-i",
+   "outcodes": "CH7",
+   "town": "BUCKLEY",
+   "postcodes": 9,
+   "postcode_list": "CH7 3PL, CH7 3PS, CH7 3PP, CH7 3NJ, CH7 3NL, CH7 3NP, CH7 3NW, CH7 1AA, CH7 3PU",
+   "started": "Tue 1 Dec, 10:28",
+   "eta": "Tue 1 Dec, 12:28",
+   "message": "There is a power cut affecting the CH7 postcode area of BUCKLEY. We aim to restore power by 01/12/2026, 12:28 but may be able to get some customers on sooner. The timeframe may change based on our investigations and the work required to fix the issue. We will keep you updated with any changes. We are sorry for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2518034-i&postcode=",
+   "restored_at": "",
+   "area": "Mold, Buckley and nearby villages"
+  }
+ ],
  "planned": [
   {
    "ref": "INCD-933939-f",
@@ -51,8 +66,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 0,
-  "this_year": 41,
+  "this_month": 1,
+  "this_year": 42,
   "average_minutes": 225,
   "longest": {
    "minutes": 612,
@@ -88,8 +103,8 @@
    {
     "outcode": "CH7",
     "area": "Mold, Buckley and nearby villages",
-    "this_year": 14,
-    "this_month": 0,
+    "this_year": 15,
+    "this_month": 1,
     "average_minutes": 219,
     "longest_minutes": 593
    },
@@ -273,11 +288,18 @@
     },
     {
      "label": "1 Dec",
-     "count": 0
+     "count": 1
     }
    ]
   },
   "recent": [
+   {
+    "start": "Tue 1 Dec, 10:28",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH7",
+    "town": "BUCKLEY"
+   },
    {
     "start": "Sun 29 Nov, 23:27",
     "end": "Mon 30 Nov, 00:43",
@@ -408,13 +430,6 @@
     "start": "Sat 7 Nov, 08:13",
     "end": "Sat 7 Nov, 10:44",
     "duration_minutes": 150,
-    "outcodes": "CH4",
-    "town": ""
-   },
-   {
-    "start": "Thu 5 Nov, 10:49",
-    "end": "Thu 5 Nov, 18:18",
-    "duration_minutes": 448,
     "outcodes": "CH4",
     "town": ""
    }
