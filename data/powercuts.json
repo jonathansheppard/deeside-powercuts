@@ -1,7 +1,22 @@
 {
- "checked_at": "2026-12-01T07:50:02.216687+00:00",
+ "checked_at": "2026-12-01T08:20:02.498865+00:00",
  "live": [],
- "planned": [],
+ "planned": [
+  {
+   "ref": "INCD-933939-f",
+   "outcodes": "CH6",
+   "town": "",
+   "postcodes": 3,
+   "postcode_list": "CH6 6HE, CH6 6HJ, CH6 6HZ",
+   "started": "Tue 17 Nov, 14:01",
+   "eta": "Tue 1 Dec, 16:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 01-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-933939-f&postcode=",
+   "restored_at": "",
+   "area": "Flint and Bagillt"
+  }
+ ],
  "restored": [
   {
    "ref": "INCD-699274-r",
