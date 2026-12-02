@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T15:50:02.313835+00:00",
+ "checked_at": "2026-12-02T16:00:03.743433+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -43,20 +43,6 @@
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2518034-i&postcode=",
    "restored_at": "Tue 1 Dec, 10:53",
-   "area": "Mold, Buckley and nearby villages"
-  },
-  {
-   "ref": "INCD-699274-r",
-   "outcodes": "CH7",
-   "town": "",
-   "postcodes": 2,
-   "postcode_list": "CH7 6LG, CH7 6NZ",
-   "started": "Mon 16 Nov, 14:55",
-   "eta": "Mon 30 Nov, 16:00",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699274-r&postcode=",
-   "restored_at": "Mon 30 Nov, 16:00",
    "area": "Mold, Buckley and nearby villages"
   }
  ],
