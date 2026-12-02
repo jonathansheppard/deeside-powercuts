@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T00:35:01.468565+00:00",
+ "checked_at": "2026-12-02T00:45:02.094733+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -44,20 +44,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699274-r&postcode=",
    "restored_at": "Mon 30 Nov, 16:00",
    "area": "Mold, Buckley and nearby villages"
-  },
-  {
-   "ref": "INCD-717095-k",
-   "outcodes": "CH7, CH4",
-   "town": "",
-   "postcodes": 70,
-   "postcode_list": "CH7 4RF, CH7 4LB, CH7 4RG, CH7 4RE, CH7 4HR, CH7 4HW, CH7 4HT, CH7 4HS, CH7 4HX, CH7 4HU, CH7 4HP, CH7 4HN, CH7 4HL, CH7 4HG, CH7 4JJ, CH7 4JB, CH7 4JA, CH7 4HY, CH4 0JR, CH7 4RR, CH7 4RP, CH7 4RT, CH7 4RN, CH7 4RW, CH7 4BH, CH7 4BN, CH7 4SQ, CH7 4UL, CH7 4SG, CH7 4SF, CH7 4SN, CH7 4SJ, CH7 4UD, CH7 4UE, CH7 4SY, CH7 4SX, CH7 4UG, CH7 4UF, CH7 4UQ, CH7 4SR, CH7 4UH, CH7 4SB, CH7 4UJ, CH7 4AG, CH7 4SL, CH7 4SP, CH7 4SW, CH7 4SS, CH7 4RQ, CH7 4SD, CH7 4RU, CH7 4RJ, CH7 4SE, CH7 4RL, CH7 4RS, CH7 4RH, CH7 4LU, CH7 4SZ, CH7 4AJ, CH47 4SB, CH7 4AQ, CH7 4DP, CH7 4HZ, CH7 4HQ, CH7 4HH, CH7 4HJ, CH7 4GA, CH7 4HA, CH7 4RZ, CH7 4SU",
-   "started": "Sun 29 Nov, 23:27",
-   "eta": "Mon 30 Nov, 01:27",
-   "message": "There is an unexpected power cut affecting the CH7 postcode area of MOLD. Our engineers are onsite to find and fix the fault as quickly and as safely as possible. We aim to restore power by 30/11/2026, 01:27. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We apologise for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717095-k&postcode=",
-   "restored_at": "Mon 30 Nov, 00:43",
-   "area": "Mold, Buckley and nearby villages; Saltney, Broughton and Penyffordd"
   }
  ],
  "stats": {
