@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T10:20:02.952188+00:00",
+ "checked_at": "2026-12-03T10:50:02.479348+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -30,20 +30,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-933939-f&postcode=",
    "restored_at": "Tue 1 Dec, 16:00",
    "area": "Flint and Bagillt"
-  },
-  {
-   "ref": "INCD-2518034-i",
-   "outcodes": "CH7",
-   "town": "BUCKLEY",
-   "postcodes": 9,
-   "postcode_list": "CH7 3PL, CH7 3PS, CH7 3PP, CH7 3NJ, CH7 3NL, CH7 3NP, CH7 3NW, CH7 1AA, CH7 3PU",
-   "started": "Tue 1 Dec, 10:28",
-   "eta": "Tue 1 Dec, 12:28",
-   "message": "There is a power cut affecting the CH7 postcode area of BUCKLEY. We aim to restore power by 01/12/2026, 12:28 but may be able to get some customers on sooner. The timeframe may change based on our investigations and the work required to fix the issue. We will keep you updated with any changes. We are sorry for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2518034-i&postcode=",
-   "restored_at": "Tue 1 Dec, 10:53",
-   "area": "Mold, Buckley and nearby villages"
   }
  ],
  "stats": {
