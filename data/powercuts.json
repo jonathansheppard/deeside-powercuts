@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T10:50:02.479348+00:00",
+ "checked_at": "2026-12-03T11:00:03.540992+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -16,20 +16,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699454-r&postcode=",
    "restored_at": "Wed 2 Dec, 16:00",
    "area": "Flint and Bagillt; Holywell and the coast"
-  },
-  {
-   "ref": "INCD-933939-f",
-   "outcodes": "CH6",
-   "town": "",
-   "postcodes": 3,
-   "postcode_list": "CH6 6HE, CH6 6HJ, CH6 6HZ",
-   "started": "Tue 17 Nov, 14:01",
-   "eta": "Tue 1 Dec, 16:00",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-933939-f&postcode=",
-   "restored_at": "Tue 1 Dec, 16:00",
-   "area": "Flint and Bagillt"
   }
  ],
  "stats": {
