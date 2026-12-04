@@ -1,7 +1,22 @@
 {
- "checked_at": "2026-12-04T11:00:02.435381+00:00",
+ "checked_at": "2026-12-04T11:05:02.158520+00:00",
  "live": [],
- "planned": [],
+ "planned": [
+  {
+   "ref": "INCD-934167-f",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 6,
+   "postcode_list": "CH8 9EQ, CH8 9ES, CH8 9EG, CH8 9EP, CH8 9ED, CH8 7AU",
+   "started": "Fri 20 Nov, 16:48",
+   "eta": "Fri 4 Dec, 14:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 04-DEC-2026 14:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-934167-f&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
  "restored": [
   {
    "ref": "INCD-699454-r",
