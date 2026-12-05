@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T14:20:02.277045+00:00",
+ "checked_at": "2026-12-05T14:25:01.855974+00:00",
  "live": [
   {
    "ref": "INCD-717497-k",
@@ -9,7 +9,7 @@
    "postcode_list": "CH5 3PN, CH5 3PU, CH5 3PW, CH5 3SN, CH5 3SP, CH5 3PL, CH5 3PR, CH5 3PP, CH5 3PT, CH5 3PS, CH5 3PB, CH5 3SW, CH4 0BW, CH5 3PZ, CH5  3PP, CH5 3QB, CH5 3NU, CH5 3SR",
    "started": "Sat 5 Dec, 12:55",
    "eta": "Sat 5 Dec, 17:00",
-   "message": "There is a power cut in the CH5 postcode area of DEESIDE. We will attempt to reset the network remotely to restore power in stages, and our emergency response team are on their way to the area to investigate the cause of the fault. We are aiming to have your power restored by 05/12/2026, 14:55. We are sorry for the inconvenience and thank you for your patience.",
+   "message": "We apologise for the continued interruption of power in the CH5 postcode area of DEESIDE. Restoration is taking longer than expected due to ongoing investigations, and we now aim to have power restored by 05/12/2026, 17:00. We will update this message if the information changes. Thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717497-k&postcode=",
    "restored_at": "",
