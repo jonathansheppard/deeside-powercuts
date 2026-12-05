@@ -1,6 +1,8 @@
 {
- "checked_at": "2026-12-05T20:10:02.356525+00:00",
- "live": [
+ "checked_at": "2026-12-05T20:20:02.114445+00:00",
+ "live": [],
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-717497-k",
    "outcodes": "CH5, CH4",
@@ -12,12 +14,9 @@
    "message": "We apologise for the continued interruption of power in the CH5 postcode area of DEESIDE. Restoration is taking longer than expected due to a fault on the overhead network, and we now aim to have power restored by 05/12/2026, 23:30. We will update this message if the information changes. Thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717497-k&postcode=",
-   "restored_at": "",
+   "restored_at": "Sat 5 Dec, 20:18",
    "area": "Queensferry, Connah's Quay, Shotton and Hawarden; Saltney, Broughton and Penyffordd"
-  }
- ],
- "planned": [],
- "restored": [
+  },
   {
    "ref": "INCD-934167-f",
    "outcodes": "CH8",
@@ -39,7 +38,7 @@
   "year_label": "2026",
   "this_month": 2,
   "this_year": 43,
-  "average_minutes": 220,
+  "average_minutes": 225,
   "longest": {
    "minutes": 612,
    "town": "DEESIDE",
@@ -52,7 +51,7 @@
     "area": "Saltney, Broughton and Penyffordd",
     "this_year": 6,
     "this_month": 1,
-    "average_minutes": 212,
+    "average_minutes": 250,
     "longest_minutes": 448
    },
    {
@@ -60,7 +59,7 @@
     "area": "Queensferry, Connah's Quay, Shotton and Hawarden",
     "this_year": 13,
     "this_month": 1,
-    "average_minutes": 287,
+    "average_minutes": 299,
     "longest_minutes": 612
    },
    {
@@ -103,7 +102,7 @@
    },
    {
     "label": "6 to 12 hours",
-    "count": 8
+    "count": 9
    },
    {
     "label": "Over 12 hours",
@@ -282,8 +281,8 @@
   "recent": [
    {
     "start": "Sat 5 Dec, 12:55",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Sat 5 Dec, 20:18",
+    "duration_minutes": 443,
     "outcodes": "CH5, CH4",
     "town": "DEESIDE"
    },
