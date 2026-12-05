@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-12-05T12:35:01.627002+00:00",
- "live": [],
+ "checked_at": "2026-12-05T13:05:02.108798+00:00",
+ "live": [
+  {
+   "ref": "INCD-717497-k",
+   "outcodes": "CH5, CH4",
+   "town": "DEESIDE",
+   "postcodes": 18,
+   "postcode_list": "CH5 3PN, CH5 3PU, CH5 3PW, CH5 3SN, CH5 3SP, CH5 3PL, CH5 3PR, CH5 3PP, CH5 3PT, CH5 3PS, CH5 3PB, CH5 3SW, CH4 0BW, CH5 3PZ, CH5  3PP, CH5 3QB, CH5 3NU, CH5 3SR",
+   "started": "Sat 5 Dec, 12:55",
+   "eta": "Sat 5 Dec, 14:55",
+   "message": "There is a power cut affecting the CH5 postcode area of DEESIDE. We aim to restore power by 05/12/2026, 14:55 but may be able to get some customers on sooner. The timeframe may change based on our investigations and the work required to fix the issue. We will keep you updated with any changes. We are sorry for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717497-k&postcode=",
+   "restored_at": "",
+   "area": "Queensferry, Connah's Quay, Shotton and Hawarden; Saltney, Broughton and Penyffordd"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -22,8 +37,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 1,
-  "this_year": 42,
+  "this_month": 2,
+  "this_year": 43,
   "average_minutes": 220,
   "longest": {
    "minutes": 612,
@@ -35,16 +50,16 @@
    {
     "outcode": "CH4",
     "area": "Saltney, Broughton and Penyffordd",
-    "this_year": 5,
-    "this_month": 0,
+    "this_year": 6,
+    "this_month": 1,
     "average_minutes": 212,
     "longest_minutes": 448
    },
    {
     "outcode": "CH5",
     "area": "Queensferry, Connah's Quay, Shotton and Hawarden",
-    "this_year": 12,
-    "this_month": 0,
+    "this_year": 13,
+    "this_month": 1,
     "average_minutes": 287,
     "longest_minutes": 612
    },
@@ -260,11 +275,18 @@
     },
     {
      "label": "5 Dec",
-     "count": 0
+     "count": 1
     }
    ]
   },
   "recent": [
+   {
+    "start": "Sat 5 Dec, 12:55",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH5, CH4",
+    "town": "DEESIDE"
+   },
    {
     "start": "Tue 1 Dec, 10:28",
     "end": "Tue 1 Dec, 10:53",
@@ -395,13 +417,6 @@
     "start": "Sun 8 Nov, 17:44",
     "end": "Sun 8 Nov, 20:09",
     "duration_minutes": 144,
-    "outcodes": "CH4",
-    "town": ""
-   },
-   {
-    "start": "Sat 7 Nov, 08:13",
-    "end": "Sat 7 Nov, 10:44",
-    "duration_minutes": 150,
     "outcodes": "CH4",
     "town": ""
    }
