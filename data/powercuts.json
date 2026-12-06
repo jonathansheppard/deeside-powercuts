@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T13:55:01.928245+00:00",
+ "checked_at": "2026-12-06T14:00:04.600356+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -16,20 +16,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-717497-k&postcode=",
    "restored_at": "Sat 5 Dec, 20:18",
    "area": "Queensferry, Connah's Quay, Shotton and Hawarden; Saltney, Broughton and Penyffordd"
-  },
-  {
-   "ref": "INCD-934167-f",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 6,
-   "postcode_list": "CH8 9EQ, CH8 9ES, CH8 9EG, CH8 9EP, CH8 9ED, CH8 7AU",
-   "started": "Fri 20 Nov, 16:48",
-   "eta": "Fri 4 Dec, 14:00",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-934167-f&postcode=",
-   "restored_at": "Fri 4 Dec, 14:00",
-   "area": "Holywell and the coast"
   }
  ],
  "stats": {
