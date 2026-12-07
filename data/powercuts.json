@@ -1,7 +1,8 @@
 {
- "checked_at": "2026-12-07T10:55:02.212523+00:00",
+ "checked_at": "2026-12-07T11:20:02.846359+00:00",
  "live": [],
- "planned": [
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-699988-r",
    "outcodes": "CH6",
@@ -10,14 +11,12 @@
    "postcode_list": "CH6 5SF",
    "started": "Tue 24 Nov, 11:54",
    "eta": "Mon 7 Dec, 12:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 07-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699988-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Mon 7 Dec, 12:00",
    "area": "Flint and Bagillt"
-  }
- ],
- "restored": [
+  },
   {
    "ref": "INCD-717497-k",
    "outcodes": "CH5, CH4",
