@@ -1,7 +1,50 @@
 {
- "checked_at": "2026-12-08T08:10:02.765440+00:00",
+ "checked_at": "2026-12-08T08:20:02.602459+00:00",
  "live": [],
- "planned": [],
+ "planned": [
+  {
+   "ref": "INCD-700168-r",
+   "outcodes": "CH7",
+   "town": "",
+   "postcodes": 8,
+   "postcode_list": "CH7 5NG, CH7 5NB, CH7 5JZ, CH7 5LG, CH7 5JY, CH7 5NQ, CH7 5LQ, CH7 5LW",
+   "started": "Thu 26 Nov, 09:07",
+   "eta": "Tue 8 Dec, 10:30",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 10:30. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700168-r&postcode=",
+   "restored_at": "",
+   "area": "Mold, Buckley and nearby villages"
+  },
+  {
+   "ref": "INCD-700006-r",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 3,
+   "postcode_list": "CH8 9AE, CH8 7AU, CH8 9ER",
+   "started": "Tue 24 Nov, 16:00",
+   "eta": "Tue 8 Dec, 16:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700006-r&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  },
+  {
+   "ref": "INCD-700000-r",
+   "outcodes": "CH4",
+   "town": "",
+   "postcodes": 2,
+   "postcode_list": "CH4 9BB, CH4 9BE",
+   "started": "Tue 24 Nov, 14:36",
+   "eta": "Tue 8 Dec, 12:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700000-r&postcode=",
+   "restored_at": "",
+   "area": "Saltney, Broughton and Penyffordd"
+  }
+ ],
  "restored": [
   {
    "ref": "INCD-699988-r",
