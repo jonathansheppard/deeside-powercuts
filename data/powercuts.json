@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T12:00:03.894515+00:00",
+ "checked_at": "2026-12-08T12:20:02.684407+00:00",
  "live": [],
  "planned": [
   {
@@ -15,6 +15,20 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-934389-f&postcode=",
    "restored_at": "",
    "area": "Mold, Buckley and nearby villages"
+  },
+  {
+   "ref": "INCD-700102-r",
+   "outcodes": "CH4",
+   "town": "",
+   "postcodes": 2,
+   "postcode_list": "CH4 9DS, CH4 9DR",
+   "started": "Wed 25 Nov, 14:58",
+   "eta": "Tue 8 Dec, 16:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700102-r&postcode=",
+   "restored_at": "",
+   "area": "Saltney, Broughton and Penyffordd"
   },
   {
    "ref": "INCD-700006-r",
