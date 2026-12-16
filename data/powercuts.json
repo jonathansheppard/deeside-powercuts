@@ -1,7 +1,37 @@
 {
- "checked_at": "2026-12-08T12:50:02.114503+00:00",
- "live": [],
- "planned": [
+ "checked_at": "2026-12-16T16:25:02.674378+00:00",
+ "live": [
+  {
+   "ref": "INCD-2525684-i",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 8,
+   "postcode_list": "CH8 8BD, CH8 8EU, CH8 8BX, CH8 8BS, CH8 8BA, CH8 8EX, CH8 8HP, CH8 8BT",
+   "started": "Wed 16 Dec, 15:37",
+   "eta": "Thu 17 Dec, 13:00",
+   "message": "We have to turn the power off in the CH8 postcode area of HOLYWELL at 09:00, 17/12/2026, so our engineers can safely carry out emergency repairs to faulty equipment on the network. We aim to restore power by 17/12/2026, 13:00. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We will update this message if the information changes. We apologise for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525684-i&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
+ "planned": [],
+ "restored": [
+  {
+   "ref": "INCD-700006-r",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 3,
+   "postcode_list": "CH8 9AE, CH8 7AU, CH8 9ER",
+   "started": "Tue 24 Nov, 16:00",
+   "eta": "Tue 8 Dec, 16:00",
+   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "planned": true,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700006-r&postcode=",
+   "restored_at": "Wed 16 Dec, 16:25",
+   "area": "Holywell and the coast"
+  },
   {
    "ref": "INCD-934389-f",
    "outcodes": "CH7",
@@ -13,7 +43,7 @@
    "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 14:00. Please accept our sincere apologies for any inconvenience this is causing.",
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-934389-f&postcode=",
-   "restored_at": "",
+   "restored_at": "Wed 16 Dec, 16:25",
    "area": "Mold, Buckley and nearby villages"
   },
   {
@@ -27,75 +57,59 @@
    "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700102-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Wed 16 Dec, 16:25",
    "area": "Saltney, Broughton and Penyffordd"
   },
   {
-   "ref": "INCD-700006-r",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 3,
-   "postcode_list": "CH8 9AE, CH8 7AU, CH8 9ER",
-   "started": "Tue 24 Nov, 16:00",
-   "eta": "Tue 8 Dec, 16:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700006-r&postcode=",
-   "restored_at": "",
-   "area": "Holywell and the coast"
-  }
- ],
- "restored": [
-  {
-   "ref": "INCD-700000-r",
-   "outcodes": "CH4",
-   "town": "",
-   "postcodes": 2,
-   "postcode_list": "CH4 9BB, CH4 9BE",
-   "started": "Tue 24 Nov, 14:36",
-   "eta": "Tue 8 Dec, 12:00",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700000-r&postcode=",
-   "restored_at": "Tue 8 Dec, 12:00",
-   "area": "Saltney, Broughton and Penyffordd"
-  },
-  {
-   "ref": "INCD-700168-r",
-   "outcodes": "CH7",
-   "town": "",
-   "postcodes": 8,
-   "postcode_list": "CH7 5NG, CH7 5NB, CH7 5JZ, CH7 5LG, CH7 5JY, CH7 5NQ, CH7 5LQ, CH7 5LW",
-   "started": "Thu 26 Nov, 09:07",
-   "eta": "Tue 8 Dec, 10:30",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700168-r&postcode=",
-   "restored_at": "Tue 8 Dec, 10:30",
-   "area": "Mold, Buckley and nearby villages"
-  },
-  {
-   "ref": "INCD-699988-r",
-   "outcodes": "CH6",
+   "ref": "INCD-701026-r",
+   "outcodes": "CH5",
    "town": "",
    "postcodes": 1,
-   "postcode_list": "CH6 5SF",
-   "started": "Tue 24 Nov, 11:54",
-   "eta": "Mon 7 Dec, 12:00",
+   "postcode_list": "CH5 3PP",
+   "started": "Wed 2 Dec, 14:12",
+   "eta": "Wed 16 Dec, 16:00",
    "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
    "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-699988-r&postcode=",
-   "restored_at": "Mon 7 Dec, 12:00",
-   "area": "Flint and Bagillt"
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-701026-r&postcode=",
+   "restored_at": "Wed 16 Dec, 16:00",
+   "area": "Queensferry, Connah's Quay, Shotton and Hawarden"
+  },
+  {
+   "ref": "INCD-2525066-i",
+   "outcodes": "CH8",
+   "town": "HOLYWELL",
+   "postcodes": 4,
+   "postcode_list": "CH8 8SH, CH8 8SQ, CH8 8QN, CH8 7DR",
+   "started": "Tue 15 Dec, 19:24",
+   "eta": "Tue 15 Dec, 23:39",
+   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525066-i&postcode=",
+   "restored_at": "Tue 15 Dec, 23:08",
+   "area": "Holywell and the coast"
+  },
+  {
+   "ref": "INCD-2525006-i",
+   "outcodes": "CH5",
+   "town": "DEESIDE",
+   "postcodes": 4,
+   "postcode_list": "CH5 1TQ, CH5 1JT, CH5 1SE, CH5 1SA",
+   "started": "Tue 15 Dec, 16:40",
+   "eta": "Tue 15 Dec, 18:40",
+   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525006-i&postcode=",
+   "restored_at": "Tue 15 Dec, 16:53",
+   "area": "Queensferry, Connah's Quay, Shotton and Hawarden"
   }
  ],
  "stats": {
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 2,
-  "this_year": 43,
-  "average_minutes": 225,
+  "this_month": 5,
+  "this_year": 46,
+  "average_minutes": 221,
   "longest": {
    "minutes": 612,
    "town": "DEESIDE",
@@ -114,9 +128,9 @@
    {
     "outcode": "CH5",
     "area": "Queensferry, Connah's Quay, Shotton and Hawarden",
-    "this_year": 13,
-    "this_month": 1,
-    "average_minutes": 299,
+    "this_year": 14,
+    "this_month": 2,
+    "average_minutes": 278,
     "longest_minutes": 612
    },
    {
@@ -138,16 +152,16 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 9,
-    "this_month": 0,
-    "average_minutes": 236,
+    "this_year": 11,
+    "this_month": 2,
+    "average_minutes": 235,
     "longest_minutes": 611
    }
   ],
   "bands": [
    {
     "label": "Under 1 hour",
-    "count": 5
+    "count": 6
    },
    {
     "label": "1 to 3 hours",
@@ -155,7 +169,7 @@
    },
    {
     "label": "3 to 6 hours",
-    "count": 11
+    "count": 12
    },
    {
     "label": "6 to 12 hours",
@@ -199,11 +213,32 @@
     },
     {
      "label": "w/c 14 Dec",
-     "count": 0
+     "count": 3
     }
    ]
   },
   "recent": [
+   {
+    "start": "Wed 16 Dec, 15:37",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": ""
+   },
+   {
+    "start": "Tue 15 Dec, 19:24",
+    "end": "Tue 15 Dec, 23:08",
+    "duration_minutes": 224,
+    "outcodes": "CH8",
+    "town": "HOLYWELL"
+   },
+   {
+    "start": "Tue 15 Dec, 16:40",
+    "end": "Tue 15 Dec, 16:53",
+    "duration_minutes": 12,
+    "outcodes": "CH5",
+    "town": "DEESIDE"
+   },
    {
     "start": "Sat 5 Dec, 12:55",
     "end": "Sat 5 Dec, 20:18",
@@ -322,27 +357,6 @@
     "duration_minutes": 37,
     "outcodes": "CH5",
     "town": "DEESIDE"
-   },
-   {
-    "start": "Fri 13 Nov, 20:39",
-    "end": "Fri 13 Nov, 22:09",
-    "duration_minutes": 90,
-    "outcodes": "CH5",
-    "town": "DEESIDE"
-   },
-   {
-    "start": "Wed 11 Nov, 20:49",
-    "end": "Wed 11 Nov, 23:04",
-    "duration_minutes": 134,
-    "outcodes": "CH8",
-    "town": ""
-   },
-   {
-    "start": "Sun 8 Nov, 17:44",
-    "end": "Sun 8 Nov, 20:09",
-    "duration_minutes": 144,
-    "outcodes": "CH4",
-    "town": ""
    }
   ]
  }
