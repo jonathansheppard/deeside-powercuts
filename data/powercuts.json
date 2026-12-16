@@ -1,6 +1,20 @@
 {
- "checked_at": "2026-12-16T20:10:03.462103+00:00",
+ "checked_at": "2026-12-16T20:20:02.406927+00:00",
  "live": [
+  {
+   "ref": "INCD-2525756-i",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 1,
+   "postcode_list": "CH8 8LH",
+   "started": "Wed 16 Dec, 17:35",
+   "eta": "Wed 16 Dec, 22:30",
+   "message": "We apologise for the continued interruption of power in the CH8 postcode area of Holywell. Restoration is taking longer than expected due to an underground cable fault , and we now aim to have power restored by 16/12/2026, 22:30. We will update this message if the information changes. Thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525756-i&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  },
   {
    "ref": "INCD-2525684-i",
    "outcodes": "CH8",
@@ -93,8 +107,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 5,
-  "this_year": 46,
+  "this_month": 6,
+  "this_year": 47,
   "average_minutes": 221,
   "longest": {
    "minutes": 612,
@@ -138,8 +152,8 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 11,
-    "this_month": 2,
+    "this_year": 12,
+    "this_month": 3,
     "average_minutes": 235,
     "longest_minutes": 611
    }
@@ -199,11 +213,18 @@
     },
     {
      "label": "w/c 14 Dec",
-     "count": 3
+     "count": 4
     }
    ]
   },
   "recent": [
+   {
+    "start": "Wed 16 Dec, 17:35",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": ""
+   },
    {
     "start": "Wed 16 Dec, 15:37",
     "end": null,
@@ -334,13 +355,6 @@
     "start": "Wed 18 Nov, 05:11",
     "end": "Wed 18 Nov, 15:23",
     "duration_minutes": 612,
-    "outcodes": "CH5",
-    "town": "DEESIDE"
-   },
-   {
-    "start": "Mon 16 Nov, 11:16",
-    "end": "Mon 16 Nov, 11:53",
-    "duration_minutes": 37,
     "outcodes": "CH5",
     "town": "DEESIDE"
    }
