@@ -1,20 +1,6 @@
 {
- "checked_at": "2026-12-16T23:00:03.016655+00:00",
+ "checked_at": "2026-12-16T23:05:01.892820+00:00",
  "live": [
-  {
-   "ref": "INCD-2525756-i",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 1,
-   "postcode_list": "CH8 8LH",
-   "started": "Wed 16 Dec, 17:35",
-   "eta": "Wed 16 Dec, 22:30",
-   "message": "We apologise for the continued interruption of power in the CH8 postcode area of Holywell. Restoration is taking longer than expected due to an underground cable fault , and we now aim to have power restored by 16/12/2026, 22:30. We will update this message if the information changes. Thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525756-i&postcode=",
-   "restored_at": "",
-   "area": "Holywell and the coast"
-  },
   {
    "ref": "INCD-2525684-i",
    "outcodes": "CH8",
@@ -32,6 +18,20 @@
  ],
  "planned": [],
  "restored": [
+  {
+   "ref": "INCD-2525756-i",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 1,
+   "postcode_list": "CH8 8LH",
+   "started": "Wed 16 Dec, 17:35",
+   "eta": "Wed 16 Dec, 22:30",
+   "message": "We apologise for the continued interruption of power in the CH8 postcode area of Holywell. Restoration is taking longer than expected due to an underground cable fault , and we now aim to have power restored by 16/12/2026, 22:30. We will update this message if the information changes. Thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525756-i&postcode=",
+   "restored_at": "Wed 16 Dec, 23:03",
+   "area": "Holywell and the coast"
+  },
   {
    "ref": "INCD-700006-r",
    "outcodes": "CH8",
@@ -109,7 +109,7 @@
   "year_label": "2026",
   "this_month": 6,
   "this_year": 47,
-  "average_minutes": 221,
+  "average_minutes": 223,
   "longest": {
    "minutes": 612,
    "town": "DEESIDE",
@@ -154,7 +154,7 @@
     "area": "Holywell and the coast",
     "this_year": 12,
     "this_month": 3,
-    "average_minutes": 235,
+    "average_minutes": 244,
     "longest_minutes": 611
    }
   ],
@@ -169,7 +169,7 @@
    },
    {
     "label": "3 to 6 hours",
-    "count": 12
+    "count": 13
    },
    {
     "label": "6 to 12 hours",
@@ -220,8 +220,8 @@
   "recent": [
    {
     "start": "Wed 16 Dec, 17:35",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Wed 16 Dec, 23:03",
+    "duration_minutes": 328,
     "outcodes": "CH8",
     "town": ""
    },
