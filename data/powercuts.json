@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T16:25:02.674378+00:00",
+ "checked_at": "2026-12-16T16:55:02.847617+00:00",
  "live": [
   {
    "ref": "INCD-2525684-i",
@@ -87,20 +87,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525066-i&postcode=",
    "restored_at": "Tue 15 Dec, 23:08",
    "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-2525006-i",
-   "outcodes": "CH5",
-   "town": "DEESIDE",
-   "postcodes": 4,
-   "postcode_list": "CH5 1TQ, CH5 1JT, CH5 1SE, CH5 1SA",
-   "started": "Tue 15 Dec, 16:40",
-   "eta": "Tue 15 Dec, 18:40",
-   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525006-i&postcode=",
-   "restored_at": "Tue 15 Dec, 16:53",
-   "area": "Queensferry, Connah's Quay, Shotton and Hawarden"
   }
  ],
  "stats": {
