@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T03:40:01.797062+00:00",
+ "checked_at": "2026-12-17T04:00:02.790923+00:00",
  "live": [
   {
    "ref": "INCD-2525684-i",
@@ -73,20 +73,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700102-r&postcode=",
    "restored_at": "Wed 16 Dec, 16:25",
    "area": "Saltney, Broughton and Penyffordd"
-  },
-  {
-   "ref": "INCD-701026-r",
-   "outcodes": "CH5",
-   "town": "",
-   "postcodes": 1,
-   "postcode_list": "CH5 3PP",
-   "started": "Wed 2 Dec, 14:12",
-   "eta": "Wed 16 Dec, 16:00",
-   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-701026-r&postcode=",
-   "restored_at": "Wed 16 Dec, 16:00",
-   "area": "Queensferry, Connah's Quay, Shotton and Hawarden"
   }
  ],
  "stats": {
