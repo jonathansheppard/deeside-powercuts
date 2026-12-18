@@ -1,6 +1,8 @@
 {
- "checked_at": "2026-12-18T13:45:02.835283+00:00",
- "live": [
+ "checked_at": "2026-12-18T13:50:02.832866+00:00",
+ "live": [],
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-2526716-i",
    "outcodes": "CH8",
@@ -12,12 +14,9 @@
    "message": "We have to turn the power off in the CH8 postcode area of HOLYWELL at 14:30 so our engineers can safely carry out emergency repairs to a cable fault close to Narrow lane substation . We aim to restore power by 18/12/2026, 17:30. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We will update this message if the information changes. We apologise for the inconvenience and thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2526716-i&postcode=",
-   "restored_at": "",
+   "restored_at": "Fri 18 Dec, 13:50",
    "area": "Holywell and the coast"
-  }
- ],
- "planned": [],
- "restored": [
+  },
   {
    "ref": "INCD-701314-r",
    "outcodes": "CH8",
@@ -123,7 +122,7 @@
   "year_label": "2026",
   "this_month": 7,
   "this_year": 48,
-  "average_minutes": 242,
+  "average_minutes": 238,
   "longest": {
    "minutes": 1118,
    "town": "",
@@ -168,14 +167,14 @@
     "area": "Holywell and the coast",
     "this_year": 13,
     "this_month": 4,
-    "average_minutes": 316,
+    "average_minutes": 295,
     "longest_minutes": 1118
    }
   ],
   "bands": [
    {
     "label": "Under 1 hour",
-    "count": 6
+    "count": 7
    },
    {
     "label": "1 to 3 hours",
@@ -234,8 +233,8 @@
   "recent": [
    {
     "start": "Fri 18 Dec, 13:07",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Fri 18 Dec, 13:50",
+    "duration_minutes": 42,
     "outcodes": "CH8",
     "town": "HOLYWELL"
    },
