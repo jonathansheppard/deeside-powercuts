@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T16:25:02.398049+00:00",
+ "checked_at": "2026-12-18T16:30:03.274542+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -72,48 +72,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525756-i&postcode=",
    "restored_at": "Wed 16 Dec, 23:03",
    "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-700006-r",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 3,
-   "postcode_list": "CH8 9AE, CH8 7AU, CH8 9ER",
-   "started": "Tue 24 Nov, 16:00",
-   "eta": "Tue 8 Dec, 16:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700006-r&postcode=",
-   "restored_at": "Wed 16 Dec, 16:25",
-   "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-934389-f",
-   "outcodes": "CH7",
-   "town": "",
-   "postcodes": 3,
-   "postcode_list": "CH7 5ER, CH7 5ES, CH7 5ED",
-   "started": "Wed 25 Nov, 16:01",
-   "eta": "Tue 8 Dec, 14:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 14:00. Please accept our sincere apologies for any inconvenience this is causing.",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-934389-f&postcode=",
-   "restored_at": "Wed 16 Dec, 16:25",
-   "area": "Mold, Buckley and nearby villages"
-  },
-  {
-   "ref": "INCD-700102-r",
-   "outcodes": "CH4",
-   "town": "",
-   "postcodes": 2,
-   "postcode_list": "CH4 9DS, CH4 9DR",
-   "started": "Wed 25 Nov, 14:58",
-   "eta": "Tue 8 Dec, 16:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 08-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing.",
-   "planned": true,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-700102-r&postcode=",
-   "restored_at": "Wed 16 Dec, 16:25",
-   "area": "Saltney, Broughton and Penyffordd"
   }
  ],
  "stats": {
