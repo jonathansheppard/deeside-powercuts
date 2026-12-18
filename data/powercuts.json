@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T22:40:02.571579+00:00",
+ "checked_at": "2026-12-18T23:05:01.442076+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -57,20 +57,6 @@
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525684-i&postcode=",
    "restored_at": "Thu 17 Dec, 10:15",
-   "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-2525756-i",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 1,
-   "postcode_list": "CH8 8LH",
-   "started": "Wed 16 Dec, 17:35",
-   "eta": "Wed 16 Dec, 22:30",
-   "message": "We apologise for the continued interruption of power in the CH8 postcode area of Holywell. Restoration is taking longer than expected due to an underground cable fault , and we now aim to have power restored by 16/12/2026, 22:30. We will update this message if the information changes. Thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525756-i&postcode=",
-   "restored_at": "Wed 16 Dec, 23:03",
    "area": "Holywell and the coast"
   }
  ],
