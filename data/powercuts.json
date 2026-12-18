@@ -1,7 +1,8 @@
 {
- "checked_at": "2026-12-18T13:10:05.015452+00:00",
+ "checked_at": "2026-12-18T13:30:02.864314+00:00",
  "live": [],
- "planned": [
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-701314-r",
    "outcodes": "CH8",
@@ -10,14 +11,12 @@
    "postcode_list": "CH8 8AW, CH8 8JA, CH8 8JP, CH8 8AU, CH8 8JX, CH8 8JZ, CH8 8HE, CH8 8AN, CH8 8HQ, CH8 8HR, CH8 8AR, CH8 8BB, CH8 8JU",
    "started": "Fri 4 Dec, 15:13",
    "eta": "Fri 18 Dec, 12:00",
-   "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 18-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this is causing.",
+   "message": "There was a fault in your area which has now been resolved. If you are still without Power. please call us on the number displayed below. Central & Southern Scotland: 0845 272 7999 or Cheshire Merseyside North Wales & North Shropshire: 0845 272 2424",
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-701314-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Fri 18 Dec, 12:00",
    "area": "Holywell and the coast"
-  }
- ],
- "restored": [
+  },
   {
    "ref": "INCD-701170-r",
    "outcodes": "CH8",
