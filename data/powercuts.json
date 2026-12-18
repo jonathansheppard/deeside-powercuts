@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-12-18T13:30:02.864314+00:00",
- "live": [],
+ "checked_at": "2026-12-18T13:45:02.835283+00:00",
+ "live": [
+  {
+   "ref": "INCD-2526716-i",
+   "outcodes": "CH8",
+   "town": "HOLYWELL",
+   "postcodes": 8,
+   "postcode_list": "CH8 8BB, CH8 8LB, CH8 8LA, CH8 8LG, CH8 8LH, CH8 8LQ, CH8 8LJ, CH8 8LL",
+   "started": "Fri 18 Dec, 13:07",
+   "eta": "Fri 18 Dec, 17:30",
+   "message": "We have to turn the power off in the CH8 postcode area of HOLYWELL at 14:30 so our engineers can safely carry out emergency repairs to a cable fault close to Narrow lane substation . We aim to restore power by 18/12/2026, 17:30. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We will update this message if the information changes. We apologise for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2526716-i&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -106,8 +121,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 6,
-  "this_year": 47,
+  "this_month": 7,
+  "this_year": 48,
   "average_minutes": 242,
   "longest": {
    "minutes": 1118,
@@ -151,8 +166,8 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 12,
-    "this_month": 3,
+    "this_year": 13,
+    "this_month": 4,
     "average_minutes": 316,
     "longest_minutes": 1118
    }
@@ -212,11 +227,18 @@
     },
     {
      "label": "w/c 14 Dec",
-     "count": 4
+     "count": 5
     }
    ]
   },
   "recent": [
+   {
+    "start": "Fri 18 Dec, 13:07",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": "HOLYWELL"
+   },
    {
     "start": "Wed 16 Dec, 17:35",
     "end": "Wed 16 Dec, 23:03",
@@ -349,13 +371,6 @@
     "duration_minutes": 94,
     "outcodes": "CH6",
     "town": "FLINT"
-   },
-   {
-    "start": "Wed 18 Nov, 05:11",
-    "end": "Wed 18 Nov, 15:23",
-    "duration_minutes": 612,
-    "outcodes": "CH5",
-    "town": "DEESIDE"
    }
   ]
  }
