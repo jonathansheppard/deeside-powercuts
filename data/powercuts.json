@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T09:55:01.786516+00:00",
+ "checked_at": "2026-12-19T10:20:02.464705+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -43,20 +43,6 @@
    "planned": true,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-701170-r&postcode=",
    "restored_at": "Thu 17 Dec, 22:00",
-   "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-2525684-i",
-   "outcodes": "CH8",
-   "town": "",
-   "postcodes": 8,
-   "postcode_list": "CH8 8BD, CH8 8EU, CH8 8BX, CH8 8BS, CH8 8BA, CH8 8EX, CH8 8HP, CH8 8BT",
-   "started": "Wed 16 Dec, 15:37",
-   "eta": "Thu 17 Dec, 13:00",
-   "message": "We have to turn the power off in the CH8 postcode area of HOLYWELL at 09:00, 17/12/2026, so our engineers can safely carry out emergency repairs to faulty equipment on the network. We aim to restore power by 17/12/2026, 13:00. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We will update this message if the information changes. We apologise for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525684-i&postcode=",
-   "restored_at": "Thu 17 Dec, 10:15",
    "area": "Holywell and the coast"
   }
  ],
