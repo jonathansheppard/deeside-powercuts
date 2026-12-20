@@ -1,23 +1,8 @@
 {
- "checked_at": "2026-12-20T13:40:02.380973+00:00",
+ "checked_at": "2026-12-20T13:55:01.550734+00:00",
  "live": [],
  "planned": [],
- "restored": [
-  {
-   "ref": "INCD-2526716-i",
-   "outcodes": "CH8",
-   "town": "HOLYWELL",
-   "postcodes": 8,
-   "postcode_list": "CH8 8BB, CH8 8LB, CH8 8LA, CH8 8LG, CH8 8LH, CH8 8LQ, CH8 8LJ, CH8 8LL",
-   "started": "Fri 18 Dec, 13:07",
-   "eta": "Fri 18 Dec, 17:30",
-   "message": "We have to turn the power off in the CH8 postcode area of HOLYWELL at 14:30 so our engineers can safely carry out emergency repairs to a cable fault close to Narrow lane substation . We aim to restore power by 18/12/2026, 17:30. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We will update this message if the information changes. We apologise for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2526716-i&postcode=",
-   "restored_at": "Fri 18 Dec, 13:50",
-   "area": "Holywell and the coast"
-  }
- ],
+ "restored": [],
  "stats": {
   "since": "26 October 2026",
   "month_label": "December",
