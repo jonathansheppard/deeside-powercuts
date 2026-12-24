@@ -1,6 +1,8 @@
 {
- "checked_at": "2026-12-24T10:05:03.543268+00:00",
- "live": [
+ "checked_at": "2026-12-24T10:30:02.861789+00:00",
+ "live": [],
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-702496-r",
    "outcodes": "CH8",
@@ -12,12 +14,9 @@
    "message": "We apologise for the continued interruption of power in the CH8 postcode area of HOLYWELL and PRESTATYN. Restoration is taking longer than expected due to a broken equipment on the overhead line network , and we now aim to have power restored by 24/12/2026, 11:00. We will update this message if the information changes. Thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702496-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Thu 24 Dec, 10:28",
    "area": "Holywell and the coast"
-  }
- ],
- "planned": [],
- "restored": [
+  },
   {
    "ref": "INCD-2528858-i",
    "outcodes": "CH8",
@@ -39,7 +38,7 @@
   "year_label": "2026",
   "this_month": 9,
   "this_year": 50,
-  "average_minutes": 235,
+  "average_minutes": 233,
   "longest": {
    "minutes": 1118,
    "town": "",
@@ -84,7 +83,7 @@
     "area": "Holywell and the coast",
     "this_year": 15,
     "this_month": 6,
-    "average_minutes": 281,
+    "average_minutes": 272,
     "longest_minutes": 1118
    }
   ],
@@ -95,7 +94,7 @@
    },
    {
     "label": "1 to 3 hours",
-    "count": 19
+    "count": 20
    },
    {
     "label": "3 to 6 hours",
@@ -154,8 +153,8 @@
   "recent": [
    {
     "start": "Thu 24 Dec, 08:00",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Thu 24 Dec, 10:28",
+    "duration_minutes": 147,
     "outcodes": "CH8",
     "town": "HOLYWELL and PRESTATYN"
    },
