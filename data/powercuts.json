@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T10:30:02.861789+00:00",
+ "checked_at": "2026-12-24T10:45:02.524803+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -11,7 +11,7 @@
    "postcode_list": "LL19 9TB, CH8 9JN, CH8 9JS, CH8 9NH, **** ***, CH8 9JW",
    "started": "Thu 24 Dec, 08:00",
    "eta": "Thu 24 Dec, 11:00",
-   "message": "We apologise for the continued interruption of power in the CH8 postcode area of HOLYWELL and PRESTATYN. Restoration is taking longer than expected due to a broken equipment on the overhead line network , and we now aim to have power restored by 24/12/2026, 11:00. We will update this message if the information changes. Thank you for your patience.",
+   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702496-r&postcode=",
    "restored_at": "Thu 24 Dec, 10:28",
