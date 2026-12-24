@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-12-24T08:05:04.012094+00:00",
- "live": [],
+ "checked_at": "2026-12-24T08:10:02.850374+00:00",
+ "live": [
+  {
+   "ref": "INCD-702496-r",
+   "outcodes": "CH8",
+   "town": "HOLYWELL and PRESTATYN",
+   "postcodes": 6,
+   "postcode_list": "LL19 9TB, CH8 9JN, CH8 9JS, CH8 9NH, **** ***, CH8 9JW",
+   "started": "Thu 24 Dec, 08:00",
+   "eta": "Thu 24 Dec, 10:00",
+   "message": "There is an unexpected power cut affecting the CH8 postcode area of HOLYWELL and PRESTATYN. Our engineers are onsite to find and fix the fault as quickly and as safely as possible. We aim to restore power by 24/12/2026, 10:00. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We apologise for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702496-r&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -22,8 +37,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 8,
-  "this_year": 49,
+  "this_month": 9,
+  "this_year": 50,
   "average_minutes": 235,
   "longest": {
    "minutes": 1118,
@@ -67,8 +82,8 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 14,
-    "this_month": 5,
+    "this_year": 15,
+    "this_month": 6,
     "average_minutes": 281,
     "longest_minutes": 1118
    }
@@ -132,11 +147,18 @@
     },
     {
      "label": "w/c 21 Dec",
-     "count": 1
+     "count": 2
     }
    ]
   },
   "recent": [
+   {
+    "start": "Thu 24 Dec, 08:00",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": "HOLYWELL and PRESTATYN"
+   },
    {
     "start": "Thu 24 Dec, 06:25",
     "end": "Thu 24 Dec, 08:05",
@@ -269,13 +291,6 @@
     "duration_minutes": 136,
     "outcodes": "CH7",
     "town": "RHYL"
-   },
-   {
-    "start": "Wed 18 Nov, 23:23",
-    "end": "Thu 19 Nov, 01:23",
-    "duration_minutes": 119,
-    "outcodes": "CH8",
-    "town": ""
    }
   ]
  }
