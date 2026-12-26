@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T07:50:01.919033+00:00",
+ "checked_at": "2026-12-26T08:10:01.644324+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -15,20 +15,6 @@
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702496-r&postcode=",
    "restored_at": "Thu 24 Dec, 10:28",
-   "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-2528858-i",
-   "outcodes": "CH8",
-   "town": "HOLYWELL",
-   "postcodes": 2,
-   "postcode_list": "CH8 9JN, CH8 9JS",
-   "started": "Thu 24 Dec, 06:25",
-   "eta": "Thu 24 Dec, 10:40",
-   "message": "There is an unexpected power cut affecting the CH8 postcode area of HOLYWELL. Our engineers are onsite. In most cases, our engineers can get your power back on by simply replacing a fuse at the local substation, however, if the fault is complex, this may take us longer to fix. Should this happen, we will keep you updated. We aim to restore power by 24/12/2026, 10:40. We are sorry for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2528858-i&postcode=",
-   "restored_at": "Thu 24 Dec, 08:05",
    "area": "Holywell and the coast"
   }
  ],
