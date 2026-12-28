@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T12:30:02.554333+00:00",
+ "checked_at": "2026-12-28T12:50:02.397124+00:00",
  "live": [
   {
    "ref": "INCD-2529614-i",
@@ -9,7 +9,7 @@
    "postcode_list": "CH8 8BB",
    "started": "Mon 28 Dec, 10:52",
    "eta": "Mon 28 Dec, 15:00",
-   "message": "There is an unplanned power cut affecting the CH8 postcode area of Brynford. We have engineers on the way. Once they arrive, they will get straight to work on investigating the fault. We are aiming to have your power restored by 28/12/2026, 15:00. We are sorry for the inconvenience and thank you for your patience.",
+   "message": "There is an unexpected power cut affecting the CH8 postcode area of Brynford. Our engineers are onsite. In most cases, our engineers can get your power back on by simply replacing a fuse at the local substation, however, if the fault is complex, this may take us longer to fix. Should this happen, we will keep you updated. We aim to restore power by 28/12/2026, 15:00. We are sorry for the inconvenience and thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2529614-i&postcode=",
    "restored_at": "",
