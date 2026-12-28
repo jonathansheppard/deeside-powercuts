@@ -1,6 +1,8 @@
 {
- "checked_at": "2026-12-28T09:25:01.848055+00:00",
- "live": [
+ "checked_at": "2026-12-28T09:55:01.730538+00:00",
+ "live": [],
+ "planned": [],
+ "restored": [
   {
    "ref": "INCD-702688-r",
    "outcodes": "CH7, CH8",
@@ -12,19 +14,17 @@
    "message": "POWER CUT PRIORITY CUSTOMER UPDATE There is an unplanned power cut in the CH7 postcode area of Nannerch. Our engineers on site have confirmed that the cause of the outage is broken equipment on the overhead line network. To complete the necessary repairs safely, we will need to turn off power to additional customers at 08:00. We aim to have all power restored by 28/12/2026, 11:00. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We are sorry for the inconvenience and thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702688-r&postcode=",
-   "restored_at": "",
+   "restored_at": "Mon 28 Dec, 09:53",
    "area": "Mold, Buckley and nearby villages; Holywell and the coast"
   }
  ],
- "planned": [],
- "restored": [],
  "stats": {
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
   "this_month": 10,
   "this_year": 51,
-  "average_minutes": 233,
+  "average_minutes": 237,
   "longest": {
    "minutes": 1118,
    "town": "",
@@ -61,7 +61,7 @@
     "area": "Mold, Buckley and nearby villages",
     "this_year": 16,
     "this_month": 2,
-    "average_minutes": 206,
+    "average_minutes": 221,
     "longest_minutes": 593
    },
    {
@@ -69,7 +69,7 @@
     "area": "Holywell and the coast",
     "this_year": 16,
     "this_month": 7,
-    "average_minutes": 272,
+    "average_minutes": 283,
     "longest_minutes": 1118
    }
   ],
@@ -88,7 +88,7 @@
    },
    {
     "label": "6 to 12 hours",
-    "count": 9
+    "count": 10
    },
    {
     "label": "Over 12 hours",
@@ -143,8 +143,8 @@
   "recent": [
    {
     "start": "Mon 28 Dec, 02:32",
-    "end": null,
-    "duration_minutes": null,
+    "end": "Mon 28 Dec, 09:53",
+    "duration_minutes": 441,
     "outcodes": "CH7, CH8",
     "town": ""
    },
