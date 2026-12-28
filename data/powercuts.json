@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T04:15:01.435365+00:00",
+ "checked_at": "2026-12-28T04:25:01.127219+00:00",
  "live": [
   {
    "ref": "INCD-702688-r",
@@ -9,7 +9,7 @@
    "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA",
    "started": "Mon 28 Dec, 02:32",
    "eta": "Mon 28 Dec, 07:00",
-   "message": "There is an unexpected power cut affecting the CH7 postcode area of MOLD. Our engineers are onsite to find and fix the fault as quickly and as safely as possible. We aim to restore power by 28/12/2026, 04:55. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We apologise for the inconvenience and thank you for your patience.",
+   "message": "We apologise for the continued interruption of power in the CH7 postcode area of MOLD. Restoration is taking longer than expected due to ongoing investigations, and we now aim to have power restored by 28/12/2026, 07:00. We will update this message if the information changes. Thank you for your patience.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702688-r&postcode=",
    "restored_at": "",
