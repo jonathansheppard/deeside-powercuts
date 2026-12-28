@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T12:20:02.494742+00:00",
+ "checked_at": "2026-12-28T12:30:02.554333+00:00",
  "live": [
   {
    "ref": "INCD-2529614-i",
@@ -26,7 +26,7 @@
    "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA, CH7 5RU, CH7 5UP, CH7 5UU, CH7 5RN, CH7 5UT, CH7 5UR, CH7 5UB, CH7 5AB, CH8 8NJ, CH7 5US",
    "started": "Mon 28 Dec, 02:32",
    "eta": "Mon 28 Dec, 11:00",
-   "message": "We are currently experiencing problems with the electricity supply in your area.  Our engineers are now working on the fault and we hope to have your electricity restored by 28-DEC-2026 11:00.  Please accept our sincere apologies for the inconvenience this is causing.",
+   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702688-r&postcode=",
    "restored_at": "Mon 28 Dec, 09:53",
