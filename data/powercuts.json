@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-28T06:45:02.496635+00:00",
+ "checked_at": "2026-12-28T06:50:01.730457+00:00",
  "live": [
   {
    "ref": "INCD-702688-r",
    "outcodes": "CH7",
    "town": "",
-   "postcodes": 17,
-   "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA",
+   "postcodes": 19,
+   "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA, CH7 5RU, CH7 5UP",
    "started": "Mon 28 Dec, 02:32",
    "eta": "Mon 28 Dec, 11:00",
    "message": "We apologise for the continued interruption of power in the CH7 postcode area of MOLD. Restoration is taking longer than expected due to ongoing investigations, and we now aim to have power restored by 28/12/2026, 09:00. We will update this message if the information changes. Thank you for your patience.",
