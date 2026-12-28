@@ -1,14 +1,29 @@
 {
- "checked_at": "2026-12-28T02:45:02.423931+00:00",
- "live": [],
+ "checked_at": "2026-12-28T03:05:01.796305+00:00",
+ "live": [
+  {
+   "ref": "INCD-702688-r",
+   "outcodes": "CH7",
+   "town": "",
+   "postcodes": 17,
+   "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA",
+   "started": "Mon 28 Dec, 02:32",
+   "eta": "Mon 28 Dec, 04:55",
+   "message": "Monitoring systems on our network have alerted us to an unexpected fault affecting a number of customers over a wide area. We apologise for the inconvenience caused, our emergency response teams have been notified and we expect your supply to be restored by 2026-12-28 5:00",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702688-r&postcode=",
+   "restored_at": "",
+   "area": "Mold, Buckley and nearby villages"
+  }
+ ],
  "planned": [],
  "restored": [],
  "stats": {
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 9,
-  "this_year": 50,
+  "this_month": 10,
+  "this_year": 51,
   "average_minutes": 233,
   "longest": {
    "minutes": 1118,
@@ -44,8 +59,8 @@
    {
     "outcode": "CH7",
     "area": "Mold, Buckley and nearby villages",
-    "this_year": 15,
-    "this_month": 1,
+    "this_year": 16,
+    "this_month": 2,
     "average_minutes": 206,
     "longest_minutes": 593
    },
@@ -121,11 +136,18 @@
     },
     {
      "label": "w/c 28 Dec",
-     "count": 0
+     "count": 1
     }
    ]
   },
   "recent": [
+   {
+    "start": "Mon 28 Dec, 02:32",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH7",
+    "town": ""
+   },
    {
     "start": "Thu 24 Dec, 08:00",
     "end": "Thu 24 Dec, 10:28",
@@ -258,13 +280,6 @@
     "duration_minutes": 148,
     "outcodes": "CH5",
     "town": ""
-   },
-   {
-    "start": "Thu 19 Nov, 08:22",
-    "end": "Thu 19 Nov, 10:38",
-    "duration_minutes": 136,
-    "outcodes": "CH7",
-    "town": "RHYL"
    }
   ]
  }
