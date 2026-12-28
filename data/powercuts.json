@@ -1,6 +1,21 @@
 {
- "checked_at": "2026-12-28T11:55:01.361460+00:00",
- "live": [],
+ "checked_at": "2026-12-28T12:20:02.494742+00:00",
+ "live": [
+  {
+   "ref": "INCD-2529614-i",
+   "outcodes": "CH8",
+   "town": "",
+   "postcodes": 1,
+   "postcode_list": "CH8 8BB",
+   "started": "Mon 28 Dec, 10:52",
+   "eta": "Mon 28 Dec, 15:00",
+   "message": "There is an unplanned power cut affecting the CH8 postcode area of Brynford. We have engineers on the way. Once they arrive, they will get straight to work on investigating the fault. We are aiming to have your power restored by 28/12/2026, 15:00. We are sorry for the inconvenience and thank you for your patience.",
+   "planned": false,
+   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2529614-i&postcode=",
+   "restored_at": "",
+   "area": "Holywell and the coast"
+  }
+ ],
  "planned": [],
  "restored": [
   {
@@ -22,8 +37,8 @@
   "since": "26 October 2026",
   "month_label": "December",
   "year_label": "2026",
-  "this_month": 10,
-  "this_year": 51,
+  "this_month": 11,
+  "this_year": 52,
   "average_minutes": 237,
   "longest": {
    "minutes": 1118,
@@ -67,8 +82,8 @@
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 16,
-    "this_month": 7,
+    "this_year": 17,
+    "this_month": 8,
     "average_minutes": 283,
     "longest_minutes": 1118
    }
@@ -136,11 +151,18 @@
     },
     {
      "label": "w/c 28 Dec",
-     "count": 1
+     "count": 2
     }
    ]
   },
   "recent": [
+   {
+    "start": "Mon 28 Dec, 10:52",
+    "end": null,
+    "duration_minutes": null,
+    "outcodes": "CH8",
+    "town": ""
+   },
    {
     "start": "Mon 28 Dec, 02:32",
     "end": "Mon 28 Dec, 09:53",
@@ -273,13 +295,6 @@
     "duration_minutes": 112,
     "outcodes": "CH8",
     "town": "HOLYWELL and LIXWM"
-   },
-   {
-    "start": "Thu 19 Nov, 11:05",
-    "end": "Thu 19 Nov, 13:33",
-    "duration_minutes": 148,
-    "outcodes": "CH5",
-    "town": ""
    }
   ]
  }
