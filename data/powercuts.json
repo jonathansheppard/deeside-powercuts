@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T09:50:01.763128+00:00",
+ "checked_at": "2026-12-30T09:55:02.127207+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -16,20 +16,6 @@
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2529614-i&postcode=",
    "restored_at": "Mon 28 Dec, 15:08",
    "area": "Holywell and the coast"
-  },
-  {
-   "ref": "INCD-702688-r",
-   "outcodes": "CH7, CH8",
-   "town": "",
-   "postcodes": 27,
-   "postcode_list": "CH7 5RJ, CH7 5QT, CH7 5RD, CH7 5RW, CH7 5RP, CH7 5RH, CH7 5RX, CH7 5RT, CH7 5RF, CH7 5BH, CH7 4DA, CH7 5RG, CH7 5RE, CH7 5QX, CH7 5RS, CH7 5RR, CH7 5QA, CH7 5RU, CH7 5UP, CH7 5UU, CH7 5RN, CH7 5UT, CH7 5UR, CH7 5UB, CH7 5AB, CH8 8NJ, CH7 5US",
-   "started": "Mon 28 Dec, 02:32",
-   "eta": "Mon 28 Dec, 11:00",
-   "message": "POWER CUT PRIORITY CUSTOMER UPDATE There is an unplanned power cut in the CH7 postcode area of Nannerch. Our engineers on site have confirmed that the cause of the outage is broken equipment on the overhead line network. To complete the necessary repairs safely, we will need to turn off power to additional customers at 08:00. We aim to have all power restored by 28/12/2026, 11:00. To protect your equipment, please switch off and unplug all electrical appliances, including your boiler. We are sorry for the inconvenience and thank you for your patience.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-702688-r&postcode=",
-   "restored_at": "Mon 28 Dec, 09:53",
-   "area": "Mold, Buckley and nearby villages; Holywell and the coast"
   }
  ],
  "stats": {
