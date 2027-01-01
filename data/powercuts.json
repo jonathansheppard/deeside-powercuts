@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T06:00:02.606844+00:00",
+ "checked_at": "2027-01-01T06:15:01.674461+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -11,7 +11,7 @@
    "postcode_list": "CH8 8SH, CH8 8SQ, CH8 8QN, CH8 7DR",
    "started": "Tue 15 Dec, 19:24",
    "eta": "Tue 15 Dec, 23:39",
-   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
+   "message": "We are currently experiencing problems with the electricity supply in your area.  We are arranging to have engineers investigate the fault, and we hope to have your electricity restored by 15-DEC-2026 23:39.  Please accept our sincere apologies for the inconvenience this is causing.",
    "planned": false,
    "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525066-i&postcode=",
    "restored_at": "Thu 31 Dec, 16:53",
