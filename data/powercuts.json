@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T23:55:01.873259+00:00",
+ "checked_at": "2027-01-01T00:00:02.946572+00:00",
  "live": [],
  "planned": [],
  "restored": [
@@ -20,79 +20,74 @@
  ],
  "stats": {
   "since": "26 October 2026",
-  "month_label": "December",
-  "year_label": "2026",
-  "this_month": 11,
-  "this_year": 52,
-  "average_minutes": 674,
-  "longest": {
-   "minutes": 22889,
-   "town": "HOLYWELL",
-   "outcodes": "CH8",
-   "date": "15 December"
-  },
+  "month_label": "January",
+  "year_label": "2027",
+  "this_month": 0,
+  "this_year": 0,
+  "average_minutes": null,
+  "longest": null,
   "by_area": [
    {
     "outcode": "CH4",
     "area": "Saltney, Broughton and Penyffordd",
-    "this_year": 6,
-    "this_month": 1,
-    "average_minutes": 250,
-    "longest_minutes": 448
+    "this_year": 0,
+    "this_month": 0,
+    "average_minutes": null,
+    "longest_minutes": null
    },
    {
     "outcode": "CH5",
     "area": "Queensferry, Connah's Quay, Shotton and Hawarden",
-    "this_year": 14,
-    "this_month": 2,
-    "average_minutes": 278,
-    "longest_minutes": 612
+    "this_year": 0,
+    "this_month": 0,
+    "average_minutes": null,
+    "longest_minutes": null
    },
    {
     "outcode": "CH6",
     "area": "Flint and Bagillt",
-    "this_year": 4,
+    "this_year": 0,
     "this_month": 0,
-    "average_minutes": 98,
-    "longest_minutes": 134
+    "average_minutes": null,
+    "longest_minutes": null
    },
    {
     "outcode": "CH7",
     "area": "Mold, Buckley and nearby villages",
-    "this_year": 16,
-    "this_month": 2,
-    "average_minutes": 221,
-    "longest_minutes": 593
+    "this_year": 0,
+    "this_month": 0,
+    "average_minutes": null,
+    "longest_minutes": null
    },
    {
     "outcode": "CH8",
     "area": "Holywell and the coast",
-    "this_year": 17,
-    "this_month": 8,
-    "average_minutes": 1615,
-    "longest_minutes": 22889
+    "this_year": 0,
+    "this_month": 0,
+    "average_minutes": null,
+    "longest_minutes": null
    }
   ],
   "bands": [
    {
     "label": "Under 1 hour",
-    "count": 7
+    "count": 0
    },
    {
     "label": "1 to 3 hours",
-    "count": 20
+    "count": 0
    },
    {
     "label": "3 to 6 hours",
-    "count": 13
+    "count": 0
    },
    {
     "label": "6 to 12 hours",
-    "count": 10
+    "count": 0
    },
    {
     "label": "Over 12 hours",
-    "count": 2
+    "count": 0
    }
   ],
   "timeline": {
