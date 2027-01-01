@@ -1,23 +1,8 @@
 {
- "checked_at": "2027-01-01T16:35:01.448076+00:00",
+ "checked_at": "2027-01-01T16:55:02.147168+00:00",
  "live": [],
  "planned": [],
- "restored": [
-  {
-   "ref": "INCD-2525066-i",
-   "outcodes": "CH8",
-   "town": "HOLYWELL",
-   "postcodes": 4,
-   "postcode_list": "CH8 8SH, CH8 8SQ, CH8 8QN, CH8 7DR",
-   "started": "Tue 15 Dec, 19:24",
-   "eta": "Tue 15 Dec, 23:39",
-   "message": "We have repaired the problem with the electricity supply in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible.  Please accept our sincere apologies for any inconvenience in the meantime.",
-   "planned": false,
-   "link": "https://powercuts.spenergynetworks.co.uk/incident?ref=INCD-2525066-i&postcode=",
-   "restored_at": "Thu 31 Dec, 16:53",
-   "area": "Holywell and the coast"
-  }
- ],
+ "restored": [],
  "stats": {
   "since": "26 October 2026",
   "month_label": "January",
